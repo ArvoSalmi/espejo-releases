@@ -8,7 +8,7 @@ Usá la cámara de tu celular Android desde una PC Windows conectada a la misma 
 - [Notas y versiones anteriores](https://github.com/ArvoSalmi/espejo-releases/releases)
 - **Android:** no necesita APK. La interfaz se abre en Chrome al escanear el QR de la aplicación Windows y se actualiza junto con ella.
 
-Versión preparada: **0.5.0**. Requisitos: Windows 10/11 de 64 bits, Android con Chrome compatible y acceso entre ambos dispositivos en la red local. No se requiere instalar Python para usar el paquete portátil.
+Versión estable: **0.5.0**. Requisitos: Windows 10/11 de 64 bits, Android con Chrome compatible y acceso entre ambos dispositivos en la red local. No se requiere instalar Python para usar el paquete portátil.
 
 ## Instalar y conectar
 
